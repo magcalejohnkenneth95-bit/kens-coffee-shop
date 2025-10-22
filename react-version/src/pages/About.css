@@ -1,0 +1,21 @@
+.about-container {
+  max-width: 800px;
+  margin: 80px auto;
+  text-align: center;
+  padding: 20px;
+  background-color: #fff7f0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-container h2 {
+  font-size: 2.2rem;
+  color: #5a3d31;
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-top: 15px;
+  color: #4b2e2b;
+}

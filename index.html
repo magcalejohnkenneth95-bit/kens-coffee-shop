@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ken's Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Ken's Coffee Shop</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="home">
+    <h2>Welcome to Ken's Coffee Shop ☕</h2>
+    <p>Your cozy spot for freshly brewed coffee and delicious pastries.</p>
+  </section>
+
+<!-- Menu -->
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+  <div class="menu-items">
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Espresso">
+      <h3>Espresso</h3>
+      <p>₱100</p>
+      <button onclick="addToCart('Espresso', 100)">Add to Cart</button>
+    </div>
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Cappuccino">
+      <h3>Cappuccino</h3>
+      <p>₱150</p>
+      <button onclick="addToCart('Cappuccino', 150)">Add to Cart</button>
+    </div>
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" alt="Latte">
+      <h3>Latte</h3>
+      <p>₱130</p>
+      <button onclick="addToCart('Latte', 130)">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <h2>Our Gallery</h2>
+    <div class="gallery-images">
+      <img src="images/espresso.jpg" alt="Coffee Cup">
+      <img src="images/cappuccino.jpg" alt="Cappuccino Art">
+      <img src="images/coffeebeans.jpg" alt="Coffee Beans">
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <section id="cart" class="cart">
+    <h2>Your Cart 🛒</h2>
+    <div class="cart-container">
+      <ul id="cartItems"></ul>
+      <p class="cart-total"><strong>Total: ₱<span id="cartTotal">0</span></strong></p>
+      <button class="btn-checkout" onclick="goToOrder()">☕ Checkout</button>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="order">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <label for="custName">Full Name</label>
+      <input type="text" id="custName" name="custName" required>
+
+      <label for="custEmail">Email</label>
+      <input type="email" id="custEmail" name="custEmail" required>
+
+      <label for="custAddress">Delivery Address</label>
+      <textarea id="custAddress" name="custAddress" rows="3" required></textarea>
+
+      <label for="orderItems">Your Items</label>
+      <textarea id="orderItems" name="orderItems" rows="4" readonly></textarea>
+
+      <label for="orderTotal">Total Amount</label>
+      <input type="text" id="orderTotal" name="orderTotal" readonly>
+
+      <button type="submit">Confirm Order</button>
+    </form>
+  </section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-form">
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ken's Coffee Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

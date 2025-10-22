@@ -1,0 +1,104 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdf9f4;
+  color: #4b2e2b;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background: linear-gradient(to right, #5a3d31, #3c241e);
+  color: white;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav a {
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d4a574;
+}
+
+/* Hero Section (Homepage) */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1400');
+  background-size: cover;
+  background-position: center;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.hero button {
+  padding: 12px 28px;
+  margin-top: 20px;
+  background-color: #d4a574;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: white;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #b17b4a;
+}
+
+/* Footer */
+footer {
+  background-color: #3c241e;
+  color: #e4d3c2;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+html, body, #root {
+  height: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto;
+}
